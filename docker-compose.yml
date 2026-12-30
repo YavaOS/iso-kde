@@ -6,6 +6,7 @@ services:
     build: .
     volumes:
       - ./:/yavalinux:ro
+      - ../iso-common:/iso-common:ro
       - ../repo:/root/yavalinux/repo:ro
       - ../pacman_cache:/var/cache/pacman/pkg
       - ../pacman_sync/iso-kde:/pacman-sync
