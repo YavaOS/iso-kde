@@ -8,4 +8,5 @@ services:
       - ./:/yavalinux:ro
       - ../repo:/root/yavalinux/repo:ro
       - ${HOME}/w/yavaos/pacman_cache:/var/cache/pacman/pkg
+      - ${HOME}/w/yavaos/pacman_sync/iso-kde:/pacman-sync
       - ./build:/output

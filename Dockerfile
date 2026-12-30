@@ -10,4 +10,5 @@ RUN pacman-key --init \
     && rm -f /var/cache/pacman/pkg/*
 
 COPY build.sh /usr/local/bin/build-iso
+COPY --chmod=755 pacstrap.sh /usr/local/bin/pacstrap
 CMD ["/usr/local/bin/build-iso"]
