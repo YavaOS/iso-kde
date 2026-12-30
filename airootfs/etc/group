@@ -1,5 +1,5 @@
 root:x:0:root
-adm:x:4:yavalinux
-wheel:x:10:yavalinux
-uucp:x:14:yavalinux
-yavalinux:x:1000:
+adm:x:4:yavaos
+wheel:x:10:yavaos
+uucp:x:14:yavaos
+yavaos:x:1000:
