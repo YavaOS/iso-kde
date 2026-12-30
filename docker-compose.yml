@@ -1,13 +1,13 @@
-name: yavalinux
+name: yavaos
 services:
   build_iso:
     network_mode: host
     privileged: true
     build: .
     volumes:
-      - ./:/yavalinux:ro
+      - ./:/yavaos:ro
       - ../iso-common:/iso-common:ro
-      - ../repo:/root/yavalinux/repo:ro
+      - ../repo:/root/yavaos/repo:ro
       - ../pacman_cache:/var/cache/pacman/pkg
       - ../pacman_sync/iso-kde:/pacman-sync
       - ./build:/output

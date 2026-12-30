@@ -1,6 +1,6 @@
 FROM archlinux
 
-WORKDIR /yavalinux
+WORKDIR /yavaos
 
 COPY mirrorlist /etc/pacman.d/mirrorlist
 

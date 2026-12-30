@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # shellcheck disable=SC2034
 
-iso_name="yavalinux-rolling-kde"
+iso_name="yavaos-rolling-kde"
 iso_label="ARCH_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
-iso_publisher="Hamed Mahmoudkhani <https://github.com/yavalinux>"
-iso_application="YavaLinux Live/Rescue DVD"
+iso_publisher="Hamed Mahmoudkhani <https://github.com/yavaos>"
+iso_application="YavaOS Live/Rescue DVD"
 iso_version="$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y.%m.%d)"
 install_dir="arch"
 buildmodes=('iso')

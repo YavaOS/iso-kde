@@ -2,10 +2,10 @@
 [Trigger]
 Operation = Install
 Type = Package
-Target = ainyava-calamares-git
+Target = yavaos-calamares-git
 
 [Action]
 Description = Configure Calamares for the KDE live account...
 When = PostTransaction
 Depends = sed
-Exec = /usr/bin/sed -i -e 's/^username: yavalinux$/username: yavaos/' -e '/^ *forbidden_names:/s/yavalinux/yavaos/' /etc/calamares/modules/removeuser.conf /etc/calamares/modules/users.conf
+Exec = /usr/bin/sed -i -e 's/^username: yavaos$/username: yavaos/' -e '/^ *forbidden_names:/s/yavaos/yavaos/' /etc/calamares/modules/removeuser.conf /etc/calamares/modules/users.conf
