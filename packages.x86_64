@@ -9,7 +9,6 @@ bcachefs-tools
 bind
 bolt
 brltty
-broadcom-wl
 btrfs-progs
 clonezilla
 cloud-init
@@ -172,7 +171,7 @@ xorg-xinit
 xf86-input-elographics
 xf86-input-libinput
 mesa
-nvidia-lts
+nvidia-open
 nvidia-utils
 
 
@@ -194,7 +193,6 @@ pulseaudio
 pulseaudio-alsa
 
 # bluetooth
-blueberry
 bluez
 bluez-libs
 bluez-utils
@@ -211,7 +209,6 @@ networkmanager-openconnect
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc
-networkmanager-qt5
 # openresolv
 # rtl8821cu-morrownr-dkms-git
 
@@ -301,7 +298,7 @@ nodejs
 npm
 # ruby
 jre-openjdk
-visual-studio-code-bin
+# visual-studio-code-bin
 sublime-text-4
 
 # devtools
@@ -332,9 +329,9 @@ nvm
 # sing-geosite
 # nekoray
 openvpn
-# telegram-desktop
-# discord
-google-chrome
+telegram-desktop
+discord
+# google-chrome
 # anydesk-bin
 firefox
 

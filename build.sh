@@ -1,5 +1,6 @@
 #!/bin/sh
 # Maintainer: Hamed Mahmoudkhani <ainyava+distro@gmail.com>
-mkdir /yavalinux/working
-mkdir /yavalinux/build
-mkarchiso -v -w /yavalinux/working -o /yavalinux/build /yavalinux
+set -eu
+
+work_dir=$(mktemp -d /tmp/yavalinux-iso.XXXXXX)/work
+exec mkarchiso -v -r -w "$work_dir" -o /output /yavalinux
