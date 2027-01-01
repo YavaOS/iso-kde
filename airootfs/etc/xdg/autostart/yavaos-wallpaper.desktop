@@ -1,7 +1,7 @@
 [Desktop Entry]
 Categories=System;Monitor;
 Comment=Does the initial wallpaper setup
-Exec=bash -c "test -f ~/.config/autostart/wallpaper-setup.desktop && exit 0; for attempt in {1..30}; do plasma-apply-wallpaperimage /usr/share/wallpapers/Ainyava/contents/images/1920x1080.png && exit 0; sleep 1; done; exit 1"
+Exec=bash -c "test -f ~/.config/autostart/wallpaper-setup.desktop && exit 0; for attempt in {1..30}; do plasma-apply-wallpaperimage /usr/share/wallpapers/Ainyava/contents/images/wallpaper.png && exit 0; sleep 1; done; exit 1"
 Icon=setup
 OnlyShowIn=KDE;
 Name=Initial Wallpaper setup
